@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Augmented Glasses HUD</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Smart glasses interface</p>
+          <h1>Vital data at a glance</h1>
+        </div>
+        <button id="themeToggle" class="ghost-button" type="button">Switch mode</button>
+      </header>
+
+      <main class="layout">
+        <section class="visor-card">
+          <div class="visor-frame">
+            <div class="lens left">
+              <div class="lens-overlay">
+                <div class="metric-row">
+                  <span class="label">Local time</span>
+                  <strong id="timeValue">--:--</strong>
+                </div>
+
+                <div class="metric-grid">
+                  <div class="metric-card">
+                    <span class="label">Steps</span>
+                    <strong id="stepsValue">0</strong>
+                  </div>
+                  <div class="metric-card">
+                    <span class="label">HR</span>
+                    <strong id="heartRateValue">0</strong>
+                  </div>
+                </div>
+
+                <div class="progress-block">
+                  <div class="progress-line">
+                    <span>Battery</span>
+                    <div class="bar"><span id="batteryBar"></span></div>
+                    <strong id="batteryValue">0%</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="lens right">
+              <div class="lens-overlay">
+                <div class="metric-row">
+                  <span class="label">Weather</span>
+                  <strong id="weatherValue">--°C</strong>
+                </div>
+
+                <div class="metric-grid">
+                  <div class="metric-card">
+                    <span class="label">Distance</span>
+                    <strong id="distanceValue">0.0 km</strong>
+                  </div>
+                  <div class="metric-card">
+                    <span class="label">Focus</span>
+                    <strong id="focusValue">Calm</strong>
+                  </div>
+                </div>
+
+                <div class="route-card">
+                  <span class="label">Route</span>
+                  <strong>Home → Office</strong>
+                  <small>2 min to destination</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="visor-footer">
+            <span>Voice assist: “Show my schedule”</span>
+            <span>Connection: Stable</span>
+          </div>
+        </section>
+
+        <aside class="insights-card">
+          <h2>Live insights</h2>
+          <ul>
+            <li>
+              <span class="label">Pulse</span>
+              <strong id="pulseSummary">Steady</strong>
+            </li>
+            <li>
+              <span class="label">Hydration</span>
+              <strong id="hydrationValue">67%</strong>
+            </li>
+            <li>
+              <span class="label">Air quality</span>
+              <strong id="airValue">Good</strong>
+            </li>
+          </ul>
+        </aside>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
